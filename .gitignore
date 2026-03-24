@@ -44,7 +44,7 @@ wheels/
 
 # Data files (optional - uncomment if needed)
 *.csv
-# data/
+#data/
 
 # Temporary files
 *.tmp
