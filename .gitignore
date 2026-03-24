@@ -43,7 +43,7 @@ wheels/
 .env.local
 
 # Data files (optional - uncomment if needed)
-*.csv
+#*.csv
 #data/
 
 # Temporary files
